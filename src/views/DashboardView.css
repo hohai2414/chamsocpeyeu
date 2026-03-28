@@ -1,0 +1,77 @@
+.dashboard-view {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.summary-cards-section {
+  display: flex;
+  gap: 16px;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  padding-bottom: 8px; /* For scrollbar breathing room */
+}
+
+/* Hide scrollbar for the row of cards */
+.summary-cards-section::-webkit-scrollbar {
+  display: none;
+}
+.summary-cards-section {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.overview-section {
+  background-color: var(--bg-surface);
+  border-radius: var(--border-radius-lg);
+  padding: 24px;
+  box-shadow: var(--box-shadow);
+}
+
+.overview-header h2 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: var(--text-dark);
+}
+
+.overview-cards-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+@media (max-width: 768px) {
+  .overview-cards-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.overview-health-card {
+  width: 100%;
+}
+
+.list-items-section {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* Animation */
+.layout-fade-in {
+  animation: fadeIn 0.4s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

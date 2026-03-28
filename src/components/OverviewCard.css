@@ -1,0 +1,39 @@
+.overview-card {
+  border-radius: var(--border-radius-md);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex: 1;
+}
+
+.overview-card.full-width {
+  flex-basis: 100%;
+}
+
+.overview-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-dark);
+  margin: 0;
+  opacity: 0.8;
+}
+
+.overview-value {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--primary); /* It seems all values use primary pink, but background changes */
+}
+
+/* Themes */
+.theme-blue {
+  background-color: var(--accent-blue-bg);
+}
+
+.theme-orange {
+  background-color: var(--accent-orange-bg);
+}
+
+.theme-green {
+  background-color: var(--accent-green-bg);
+}

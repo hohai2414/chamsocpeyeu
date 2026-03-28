@@ -1,0 +1,20 @@
+.app-header {
+  background: linear-gradient(90deg, #D81B60 0%, #E91E63 50%, #F06292 100%);
+  color: var(--text-white);
+  padding: 16px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: var(--box-shadow);
+}
+
+.app-header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.app-header h1 {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0;
+}

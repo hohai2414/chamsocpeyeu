@@ -1,0 +1,27 @@
+.list-item {
+  background-color: var(--bg-surface);
+  border-radius: var(--border-radius-md);
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: var(--box-shadow);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-bottom: 12px;
+}
+
+.list-item:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--box-shadow-hover);
+}
+
+.list-icon {
+  font-size: 20px;
+}
+
+.list-text {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text-dark);
+}
